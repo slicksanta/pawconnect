@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adopt a Pet</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Adopt a Pet 🐾</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="vet.html">Book a Vet</a>
+      <a href="walker.html">Hire a Walker</a>
+      <a href="contact.html">Contact</a>
+      
+    </nav>
+  </header>
+
+  <section>
+    <h2>Available Pets</h2>
+    <div id="pet-list" class="card-container"></div>
+  </section>
+
+  <section>
+    <h2>Adoption Request Form</h2>
+    <form id="adopt-form">
+      <input type="text" id="adopter-name" placeholder="Your Name" required>
+      <input type="email" id="adopter-email" placeholder="Your Email" required>
+      <input type="text" id="pet-name" placeholder="Pet Name" required>
+      <button type="submit">Adopt Me</button>
+    </form>
+  </section>
+</body>
+</html>
+

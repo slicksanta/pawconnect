@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book a Vet</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Book a Vet 🩺</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="vet.html">Book a Vet</a>
+      <a href="walker.html">Hire a Walker</a>
+      <a href="contact.html">Contact</a>
+      
+    </nav>
+  </header>
+
+  <section>
+    <h2>Available Vets</h2>
+    <div id="vet-list" class="card-container"></div>
+  </section>
+
+  <section>
+    <h2>Book Appointment</h2>
+    <form id="vet-form">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <input type="text" placeholder="Vet name" required>
+      <input type="date" placeholder="appointment date" required> 
+      <input type="time" placeholder="appointment time" required>
+      <button type="submit">book now</button>
+    </form>
+  </section>
+</body>
+</html>
+
